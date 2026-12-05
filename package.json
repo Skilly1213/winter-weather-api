@@ -1,0 +1,4 @@
+{ "name": "nws-winter-outlook", "version": "1.0.0", "type": "module",
+  "description": "8-day US winter weather outlook from NWS (api.weather.gov) model data",
+  "bin": { "winter": "winter.js" },
+  "scripts": { "start": "node winter.js" }, "engines": { "node": ">=18" } }

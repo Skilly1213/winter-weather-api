@@ -1,0 +1,1347 @@
+{
+  "generated": "2026-12-05T19:06:34.107Z",
+  "alertCount": 76,
+  "alerts": [
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Yuma County; Cheyenne County"
+    },
+    {
+      "event": "Winter Storm Warning",
+      "area": "Kit Carson County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Converse County Lower Elevations; East Platte County; Goshen County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Ferris/Seminoe/Shirley Mountains"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Central Laramie Range and Southwest Platte County; Central Laramie County"
+    },
+    {
+      "event": "Winter Storm Warning",
+      "area": "North Sioux; Niobrara County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "South Laramie Range; South Laramie Range Foothills"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "North Snowy Range Foothills"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Scotts Bluff; South Sioux"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Sierra Madre Range; Snowy Range"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Shirley Basin; Laramie Valley"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Central Carbon County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Dawes; Box Butte; Morrill; Cheyenne"
+    },
+    {
+      "event": "Winter Storm Warning",
+      "area": "North Laramie Range"
+    },
+    {
+      "event": "Winter Storm Warning",
+      "area": "Banner; Kimball; East Laramie County"
+    },
+    {
+      "event": "Freezing Fog Advisory",
+      "area": "Anchorage; Lower Matanuska Valley; NW Kenai Peninsula"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Boulder And Jefferson Counties Below 6000 Feet/West Broomfield County; North Douglas County Below 6000 Feet/Denver/West Adams and Arapahoe Counties/East Broomfield County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Central and South Weld County; Morgan County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "South and East Jackson/Larimer/North and Northeast Grand/Northwest Boulder Counties Above 9000 Feet; South and Southeast Grand/West Central and Southwest Boulder/Gilpin/Clear Creek/Summit/North and West Park Counties Above 9000 Feet; Larimer and Boulder Counties Between 6000 and 9000 Feet"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Jefferson and West Douglas Counties Above  6000 Feet/Gilpin/Clear Creek/Northeast Park Counties Below 9000 Feet"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Southeast Elbert County Below 6000 Feet/South Lincoln County"
+    },
+    {
+      "event": "Winter Storm Warning",
+      "area": "Elbert/Central and East Douglas Counties Above 6000 Feet; Central and East Adams and Arapahoe Counties; North and Northeast Elbert County Below 6000 Feet/North Lincoln County; Washington County"
+    },
+    {
+      "event": "Freeze Warning",
+      "area": "Mazatzal Mountains"
+    },
+    {
+      "event": "Freeze Warning",
+      "area": "Aguila Valley"
+    },
+    {
+      "event": "Freeze Warning",
+      "area": "San Carlos; Globe/Miami"
+    },
+    {
+      "event": "Freeze Warning",
+      "area": "Upper Santa Cruz River and Altar Valleys including Nogales; Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Upper Gila River and Aravaipa Valleys including Clifton/Safford"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Gallatin Valley"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Gallatin and Madison County Mountains and Centennial Mountains"
+    },
+    {
+      "event": "Cold Weather Advisory",
+      "area": "North Bay Interior Valleys; Eastern Santa Clara Hills; East Bay Hills; Southern Salinas Valley/Arroyo Seco and Lake San Antonio; Santa Lucia Mountains and Los Padres National Forest; Mountains Of San Benito County And Interior Monterey County Including Pinnacles National Park"
+    },
+    {
+      "event": "Freezing Fog Advisory",
+      "area": "Yakima Valley"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Wasatch Back; Bear Lake and Bear River Valley; Southwest Wyoming"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Wasatch Mountains I-80 North; Wasatch Mountains South of I-80; Central Mountains"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Western Uinta Mountains; Wasatch Plateau/Book Cliffs"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Teller County/Rampart Range above 7500fT/Pike's Peak Between 7500 And 11000 Ft; Pikes Peak above 11000 Ft"
+    },
+    {
+      "event": "Winter Storm Warning",
+      "area": "Northern El Paso County/Monument Ridge/Rampart Range Below 7500 Ft"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Trinidad Vicinity/Western Las Animas County Below 7500 Ft; Eastern Las Animas County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Crowley County; La Junta Vicinity/Otero County; Western Kiowa County; Eastern Kiowa County; Las Animas Vicinity/Bent County; Lamar Vicinity/Prowers County; Springfield Vicinity/Baca County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Northern Campbell"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Southern Campbell"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Lander Foothills"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Green Mountains and Rattlesnake Range"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Upper Wind River Basin; Wind River Basin"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Natrona County Lower Elevations"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Owl Creek and Bridger Mountains"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Wind River Mountains West"
+    },
+    {
+      "event": "Winter Storm Warning",
+      "area": "Casper Mountain"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Northeast Johnson County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Yellowstone National Park; Absaroka Mountains"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Salt River and Wyoming Ranges"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Cody Foothills"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Southeast Bighorn Basin"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Bighorn Mountains West; Bighorn Mountains Southeast"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Upper Green River Basin Foothills; Upper Green River Basin; South Lincoln County"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Southeast Johnson County"
+    },
+    {
+      "event": "Winter Storm Warning",
+      "area": "Wind River Mountains East"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Southwest Bighorn Basin"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Pryor/Northern Bighorn Mountains; Northeast Bighorn Mountains"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Bighorn Canyon"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Southern Big Horn; Sheridan Foothills"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Red Lodge Foothills; Beartooth Foothills; Southeastern Carbon"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Powder River; Southern Rosebud"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Northwest Aroostook; Northeast Aroostook"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Eastern Uinta Mountains"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Shishmaref; Bering Strait Coast"
+    },
+    {
+      "event": "Blizzard Warning",
+      "area": "St Lawrence Island"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Municipality of Skagway; Haines Borough and Klukwan"
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "area": "Cape Krusenstern to Cape Thompson out to 15 NM"
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "area": "Wales to Cape Thompson greater than 15 NM"
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "area": "Cape Thompson to Cape Beaufort from 15 to 85 NM"
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "area": "Cape Thompson to Cape Beaufort out to 15 NM"
+    },
+    {
+      "event": "Winter Storm Warning",
+      "area": "Marsh and Arbon Highlands; Franklin/Eastern Oneida Region; Bear River Range; Bear Lake Valley; Blackfoot Mountains; Caribou Range"
+    },
+    {
+      "event": "Winter Weather Advisory",
+      "area": "Lower Snake River Plain"
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "area": "Wales to Cape Thompson greater than 15 NM"
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "area": "Cape Krusenstern to Cape Thompson out to 15 NM"
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "area": "Cape Thompson to Cape Beaufort from 15 to 85 NM"
+    },
+    {
+      "event": "Heavy Freezing Spray Warning",
+      "area": "Cape Thompson to Cape Beaufort out to 15 NM"
+    }
+  ],
+  "outlooks": [
+    {
+      "name": "Seattle, WA",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 49,
+          "lowF": 41,
+          "windChillF": 40,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 49,
+          "lowF": 39,
+          "windChillF": 38,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 50,
+          "lowF": 42,
+          "windChillF": 39,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 54,
+          "lowF": 47,
+          "windChillF": 43,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 54,
+          "lowF": 49,
+          "windChillF": 44,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 54,
+          "lowF": 49,
+          "windChillF": 43,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 52,
+          "lowF": 41,
+          "windChillF": 36,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 47,
+          "lowF": 41,
+          "windChillF": 38,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Denver, CO",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 50,
+          "lowF": 29,
+          "windChillF": 30,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 41,
+          "lowF": 25,
+          "windChillF": 17,
+          "snowIn": 2.9,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 40,
+          "lowF": 16,
+          "windChillF": 9,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 40,
+          "lowF": 16,
+          "windChillF": 10,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 47,
+          "lowF": 17,
+          "windChillF": 11,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 52,
+          "lowF": 23,
+          "windChillF": 16,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 54,
+          "lowF": 25,
+          "windChillF": 18,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 54,
+          "lowF": 21,
+          "windChillF": 14,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Salt Lake City, UT",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 38,
+          "lowF": 32,
+          "windChillF": 28,
+          "snowIn": 0.1,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 39,
+          "lowF": 26,
+          "windChillF": 26,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 39,
+          "lowF": 21,
+          "windChillF": 22,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 37,
+          "lowF": 23,
+          "windChillF": 23,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 42,
+          "lowF": 24,
+          "windChillF": 26,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 47,
+          "lowF": 27,
+          "windChillF": 26,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 47,
+          "lowF": 31,
+          "windChillF": 29,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 43,
+          "lowF": 24,
+          "windChillF": 26,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Minneapolis, MN",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 46,
+          "lowF": 40,
+          "windChillF": 36,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 46,
+          "lowF": 38,
+          "windChillF": 30,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 43,
+          "lowF": 27,
+          "windChillF": 21,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 44,
+          "lowF": 28,
+          "windChillF": 24,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 47,
+          "lowF": 29,
+          "windChillF": 23,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 47,
+          "lowF": 33,
+          "windChillF": 27,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 47,
+          "lowF": 29,
+          "windChillF": 25,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 47,
+          "lowF": 32,
+          "windChillF": 24,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Chicago, IL",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 54,
+          "lowF": 52,
+          "windChillF": null,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 54,
+          "lowF": 49,
+          "windChillF": 46,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 53,
+          "lowF": 33,
+          "windChillF": 22,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 45,
+          "lowF": 31,
+          "windChillF": 24,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 45,
+          "lowF": 33,
+          "windChillF": 29,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 46,
+          "lowF": 35,
+          "windChillF": 29,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 48,
+          "lowF": 35,
+          "windChillF": 29,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 50,
+          "lowF": 39,
+          "windChillF": 33,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Detroit, MI",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 54,
+          "lowF": 48,
+          "windChillF": 44,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 59,
+          "lowF": 44,
+          "windChillF": 42,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 59,
+          "lowF": 37,
+          "windChillF": 28,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 43,
+          "lowF": 29,
+          "windChillF": 25,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 44,
+          "lowF": 31,
+          "windChillF": 28,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 44,
+          "lowF": 32,
+          "windChillF": 27,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 44,
+          "lowF": 33,
+          "windChillF": 29,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 48,
+          "lowF": 34,
+          "windChillF": 29,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Buffalo, NY",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 54,
+          "lowF": 51,
+          "windChillF": 42,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 58,
+          "lowF": 38,
+          "windChillF": 35,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 58,
+          "lowF": 42,
+          "windChillF": 30,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 45,
+          "lowF": 32,
+          "windChillF": 28,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 44,
+          "lowF": 35,
+          "windChillF": 30,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 46,
+          "lowF": 35,
+          "windChillF": 30,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 46,
+          "lowF": 36,
+          "windChillF": 32,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 50,
+          "lowF": 36,
+          "windChillF": 32,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "New York, NY",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 65,
+          "lowF": 56,
+          "windChillF": null,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 65,
+          "lowF": 47,
+          "windChillF": 41,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 64,
+          "lowF": 55,
+          "windChillF": null,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 64,
+          "lowF": 43,
+          "windChillF": 38,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 51,
+          "lowF": 40,
+          "windChillF": 35,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 52,
+          "lowF": 42,
+          "windChillF": 39,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 52,
+          "lowF": 44,
+          "windChillF": 38,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 54,
+          "lowF": 43,
+          "windChillF": 37,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Boston, MA",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 63,
+          "lowF": 44,
+          "windChillF": 44,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 63,
+          "lowF": 37,
+          "windChillF": 32,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 66,
+          "lowF": 43,
+          "windChillF": 40,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 66,
+          "lowF": 33,
+          "windChillF": 28,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 49,
+          "lowF": 34,
+          "windChillF": 29,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 49,
+          "lowF": 35,
+          "windChillF": 32,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 49,
+          "lowF": 39,
+          "windChillF": 33,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 51,
+          "lowF": 37,
+          "windChillF": 30,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Burlington, VT",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 53,
+          "lowF": 40,
+          "windChillF": 36,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 53,
+          "lowF": 26,
+          "windChillF": 20,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 56,
+          "lowF": 37,
+          "windChillF": 27,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 56,
+          "lowF": 26,
+          "windChillF": 18,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 43,
+          "lowF": 29,
+          "windChillF": 26,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 44,
+          "lowF": 30,
+          "windChillF": 23,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 44,
+          "lowF": 32,
+          "windChillF": 29,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 43,
+          "lowF": 30,
+          "windChillF": 26,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Fargo, ND",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 38,
+          "lowF": 26,
+          "windChillF": 23,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 38,
+          "lowF": 28,
+          "windChillF": 20,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 40,
+          "lowF": 19,
+          "windChillF": 11,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 41,
+          "lowF": 20,
+          "windChillF": 13,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 46,
+          "lowF": 28,
+          "windChillF": 20,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 46,
+          "lowF": 28,
+          "windChillF": 19,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 44,
+          "lowF": 27,
+          "windChillF": 20,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 44,
+          "lowF": 26,
+          "windChillF": 14,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Anchorage, AK",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 22,
+          "lowF": 22,
+          "windChillF": 22,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 22,
+          "lowF": 15,
+          "windChillF": 15,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 29,
+          "lowF": 19,
+          "windChillF": 9,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 29,
+          "lowF": 23,
+          "windChillF": 19,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 28,
+          "lowF": 20,
+          "windChillF": 20,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 25,
+          "lowF": 13,
+          "windChillF": 13,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 19,
+          "lowF": 7,
+          "windChillF": 4,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 19,
+          "lowF": 9,
+          "windChillF": 7,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Kansas City, MO",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 57,
+          "lowF": 48,
+          "windChillF": null,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 57,
+          "lowF": 46,
+          "windChillF": 40,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 52,
+          "lowF": 30,
+          "windChillF": 26,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 46,
+          "lowF": 26,
+          "windChillF": 25,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 48,
+          "lowF": 27,
+          "windChillF": 28,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 49,
+          "lowF": 32,
+          "windChillF": 27,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 55,
+          "lowF": 31,
+          "windChillF": 27,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 55,
+          "lowF": 37,
+          "windChillF": 33,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Atlanta, GA",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 75,
+          "lowF": 65,
+          "windChillF": null,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 75,
+          "lowF": 59,
+          "windChillF": null,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 74,
+          "lowF": 62,
+          "windChillF": null,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 67,
+          "lowF": 46,
+          "windChillF": 45,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 61,
+          "lowF": 46,
+          "windChillF": 46,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 56,
+          "lowF": 45,
+          "windChillF": 42,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 56,
+          "lowF": 39,
+          "windChillF": 34,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 57,
+          "lowF": 36,
+          "windChillF": 36,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    },
+    {
+      "name": "Dallas, TX",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "highF": 79,
+          "lowF": 58,
+          "windChillF": null,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-06",
+          "highF": 79,
+          "lowF": 58,
+          "windChillF": null,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-07",
+          "highF": 67,
+          "lowF": 43,
+          "windChillF": 37,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-08",
+          "highF": 56,
+          "lowF": 35,
+          "windChillF": 36,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-09",
+          "highF": 56,
+          "lowF": 38,
+          "windChillF": 40,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-10",
+          "highF": 60,
+          "lowF": 37,
+          "windChillF": 37,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-11",
+          "highF": 63,
+          "lowF": 36,
+          "windChillF": 34,
+          "snowIn": 0,
+          "iceIn": 0
+        },
+        {
+          "date": "2026-12-12",
+          "highF": 63,
+          "lowF": 43,
+          "windChillF": 38,
+          "snowIn": 0,
+          "iceIn": 0
+        }
+      ]
+    }
+  ]
+}
